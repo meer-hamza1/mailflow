@@ -1,0 +1,97 @@
+// logs cleared
+{
+  "timestamp": "2026-06-18T09:53:12.645Z",
+  "recipient": "meerhamza11449@gmail.com",
+  "emailsArray": [
+    "meerhamza11449@gmail.com"
+  ],
+  "event": {
+    "summary": "Meeting Invitation",
+    "description": "Scheduled via AI Assistant",
+    "start": {
+      "dateTime": "2026-06-18T12:35:00",
+      "timeZone": "Asia/Calcutta"
+    },
+    "end": {
+      "dateTime": "2026-06-18T13:35:00",
+      "timeZone": "Asia/Calcutta"
+    },
+    "attendees": [
+      {
+        "email": "meerhamza11449@gmail.com"
+      }
+    ]
+  }
+}
+{
+  "timestamp": "2026-06-18T09:55:22.760Z",
+  "recipient": "sayedmeerhamza01@gmail.com",
+  "emailsArray": [
+    "sayedmeerhamza01@gmail.com"
+  ],
+  "event": {
+    "summary": "Meeting Invitation",
+    "description": "Scheduled via AI Assistant",
+    "start": {
+      "dateTime": "2026-06-18T15:21:00",
+      "timeZone": "Asia/Calcutta"
+    },
+    "end": {
+      "dateTime": "2026-06-18T16:21:00",
+      "timeZone": "Asia/Calcutta"
+    },
+    "attendees": [
+      {
+        "email": "sayedmeerhamza01@gmail.com"
+      }
+    ]
+  }
+}
+{
+  "timestamp": "2026-06-18T09:56:52.689Z",
+  "recipient": "meerhamza11449@gmail.com",
+  "emailsArray": [
+    "meerhamza11449@gmail.com"
+  ],
+  "event": {
+    "summary": "Meeting Invitation",
+    "description": "Scheduled via AI Assistant",
+    "start": {
+      "dateTime": "2026-06-18T12:35:00",
+      "timeZone": "Asia/Calcutta"
+    },
+    "end": {
+      "dateTime": "2026-06-18T13:35:00",
+      "timeZone": "Asia/Calcutta"
+    },
+    "attendees": [
+      {
+        "email": "meerhamza11449@gmail.com"
+      }
+    ]
+  }
+}
+{
+  "timestamp": "2026-06-18T15:17:01.429Z",
+  "recipient": "sayedmeerhamza01@gmail.com",
+  "emailsArray": [
+    "sayedmeerhamza01@gmail.com"
+  ],
+  "event": {
+    "summary": "Meeting Invitation",
+    "description": "Scheduled via AI Assistant",
+    "start": {
+      "dateTime": "2026-06-18T09:00:00",
+      "timeZone": "Asia/Calcutta"
+    },
+    "end": {
+      "dateTime": "2026-06-18T10:00:00",
+      "timeZone": "Asia/Calcutta"
+    },
+    "attendees": [
+      {
+        "email": "sayedmeerhamza01@gmail.com"
+      }
+    ]
+  }
+}
